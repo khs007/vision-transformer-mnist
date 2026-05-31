@@ -1,0 +1,23 @@
+# Dataset (auto-downloaded by torchvision)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
